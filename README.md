@@ -10,7 +10,7 @@ This tool captures your actions in real-time so you never forget what you did, w
 ## Features
 - **Session Metadata**: Project, Goal, and Tools (auto-saved in your browser).
 - **9 Log Categories**: Research, Observation, Reference, Action, Finding, Problem, Solution, Next Step, Check-in.
-- **Auto Check-in**: Asks what you're doing every 10 minutes (great for time-awareness).
+- **Auto Check-in**: Asks what you're doing every 30 minutes (great for time-awareness).
 - **Distraction Logger**: One-click log for when you lose focus.
 - **Dual Export**: 
   - `session-YYYY-MM-DD.md` – Clean Markdown report for your GitHub repo.
